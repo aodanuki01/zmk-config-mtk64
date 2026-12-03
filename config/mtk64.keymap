@@ -47,11 +47,11 @@
         default_layer {
             display-name = "DEF";
             bindings = <
-&kp ESC  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp DELETE  &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp BACKSPACE  &kp LCTRL  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K  &kp L  &kp MINUS  &kp ENTER  &kp LSHFT  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp PRINTSCREEN  &kp JP_RBKT  &kp N  &kp M  &kp COMMA  &kp DOT  &kp LEFT_ARROW  &kp RIGHT_ARROW  &kp LALT  &kp LGUI  &mkp MB1  &mkp MB2  &kp LANGUAGE_1  &kp ENTER  &kp UP_ARROW  &kp DOWN_ARROW  &tog 2  &kp LC(KP_NUMBER_0)  &lt 3 LANG1  &kp LANGUAGE_2  &kp ENTER  &tog 2  &kp LG(C)  &kp LG(V)  &mo 1  &mo 2  &mo 3  &mo 1  &mo 2  &mo 3  &mo 1  &mo 2  &mo 3
+&kp ESC  &mt LG(N1) N1  &mt LG(N2) NUMBER_2  &mt LG(NUMBER_3) NUMBER_3  &mt LG(N4) NUMBER_4  &mt LG(N5) N5  &mt LG(NUMBER_6) NUMBER_6  &mt LC(N7) NUMBER_7  &mt LG(N8) NUMBER_8  &mt LG(N9) NUMBER_9  &kp N0  &kp J  &mt EQUAL MINUS  &kp Q  &mt LEFT_GUI W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp DELETE  &mt LCTRL LESS_THAN  &mt LEFT_ALT A  &kp S  &kp D  &kp F  &kp G  &kp H  &mkp MB1  &kp K  &kp L  &kp UP_ARROW  &kp BACKSPACE  &mt LSHFT GREATER_THAN  &kp Z  &kp X  &kp C  &kp V  &kp B  &mt (NON_US_BACKSLASH) LS(NUMBER_8)  &mt (RIGHT_BRACE) LS(N9)  &kp N  &kp M  &mkp MB2  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &lt 5 LANG1  &lt 5 LANG1  &mt LCTRL SPACE  &kp LC(C)  &kp LANGUAGE_1  &mt LEFT_SHIFT ENTER  &lt 4 LANGUAGE_2  &lt 4 LANGUAGE_2  &mt (LS(LC(T))) LC(W)  &mt (LC(NUMBER_0)) LC(T)  &kp LC(V)  &kp LANGUAGE_2  &kp ENTER  &tog 2  &lt 5 F2  &kp LG(V)  &mo 1  &mo 2  &mo 3  &mo 1  &mo 2  &mo 3  &mo 1  &mo 2  &mo 3
             >;
 
             sensor-bindings =
-                <&inc_dec_kp (LC(TAB)) LC(LS(TAB))>,
+                <&inc_dec_kp LS(TAB) TAB>,
                 <&scroll_up_down SCRL_UP SCRL_DOWN>;
         };
 
@@ -96,7 +96,7 @@
         layer_5 {
             display-name = "L5";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp MINUS  &kp COLON  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp CARET  &trans  &trans  &trans  &trans  &trans  &trans  &kp COMMA  &kp SLASH  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp PLUS  &trans  &trans  &trans  &trans  &trans  &trans  &kp DOT  &kp KP_NUMBER_0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_EQUAL  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
